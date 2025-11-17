@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Varshith — Personal Website</title>
+  <meta name="description" content="Varshith — Class 6 student. Sports achievements: Kabaddi 1st prize, Handball 2nd prize, Cricket 1st prize, Kho-Kho 1st prize, Volleyball running 2nd prize, Football 2nd prize." />
+  <style>
+    :root{--bg:#f7f9fc;--card:#ffffff;--accent:#0b72ff;--muted:#6b7280;--shadow:0 6px 18px rgba(11, 114, 255, 0.08)}
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; background:var(--bg); color:#0f172a; line-height:1.5}
+    .container{max-width:980px;margin:36px auto;padding:20px}
+
+    header{display:flex;gap:20px;align-items:center}
+    .avatar{width:128px;height:128px;border-radius:16px;object-fit:cover;border:4px solid var(--card);box-shadow:var(--shadow);background:linear-gradient(135deg,#e6f0ff,#fff)}
+    h1{font-size:26px;margin:0}
+    .subtitle{color:var(--muted);margin-top:6px}
+
+    .card{background:var(--card);border-radius:14px;padding:18px;margin-top:18px;box-shadow:var(--shadow)}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:18px}
+
+    .ach-list{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+    .ach{background:#f1f5f9;padding:10px 12px;border-radius:999px;font-weight:600;color:#0f172a}
+
+    .skills{display:flex;gap:10px;flex-wrap:wrap}
+    .skill{background:linear-gradient(90deg,#eef2ff,#fff);padding:8px 10px;border-radius:8px;font-weight:600}
+
+    .stats{display:flex;gap:12px;flex-wrap:wrap}
+    .stat{flex:1;background:#fff;border-radius:10px;padding:12px;text-align:center;box-shadow:0 4px 12px rgba(15,23,42,0.04)}
+    .stat strong{display:block;font-size:20px}
+
+    footer{margin-top:26px;text-align:center;color:var(--muted)}
+
+    /* Responsive */
+    @media (max-width:920px){.grid{grid-template-columns:1fr} .avatar{width:100px;height:100px}}
+
+    /* small interactive nav */
+    nav{display:flex;gap:10px;flex-wrap:wrap}
+    .btn{background:var(--accent);color:#fff;padding:8px 12px;border-radius:10px;text-decoration:none;font-weight:700}
+    .ghost{background:transparent;border:2px solid #e6eefc;color:var(--accent);padding:6px 10px;border-radius:10px}
+
+    /* achievements table */
+    table{width:100%;border-collapse:collapse;margin-top:10px}
+    td,th{padding:10px;border-bottom:1px solid #eef2f7;text-align:left}
+
+    /* small gallery */
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+    .gallery img{width:100%;height:80px;object-fit:cover;border-radius:8px}
+
+    /* theme: dark */
+    .dark{--bg:#05060a;--card:#0b1220;--accent:#5ab0ff;--muted:#9aa4b2;color:#e6eef8}
+    .dark .card{box-shadow:0 6px 18px rgba(0,0,0,0.6)}
+  </style>
+</head>
+<body>
+  <div class="container" id="page">
+    <header>
+      <img src="profile.jpg" alt="Varshith profile picture" class="avatar" id="avatar" />
+      <div>
+        <h1>Hi — I am <span style="color:var(--accent)">Varshith</span></h1>
+        <div class="subtitle">Class 6 student • Sports enthusiast • Proud winner</div>
+        <nav style="margin-top:10px">
+          <a class="btn" href="#achievements">My Achievements</a>
+          <a class="ghost" id="themeToggle" href="#">Toggle Theme</a>
+        </nav>
+      </div>
+    </header>
+
+    <div class="grid">
+      <main>
+        <section class="card" id="about">
+          <h2>About me</h2>
+          <p>Hello! I'm <strong>Varshith</strong>, studying in <strong>6th class</strong>. I love playing team sports, learning new things, and taking part in school competitions.</p>
+
+          <div style="margin-top:12px">
+            <h3 style="margin:0 0 8px 0">Sports & Awards</h3>
+            <div class="ach-list">
+              <div class="ach">Kabaddi — 1st prize</div>
+              <div class="ach">Handball — 2nd prize</div>
+              <div class="ach">Cricket — 1st prize</div>
+              <div class="ach">Kho-Kho — 1st prize</div>
+              <div class="ach">Volleyball (Running) — 2nd prize</div>
+              <div class="ach">Football — 2nd prize</div>
+            </div>
+          </div>
+        </section>
+
+        <section class="card" id="achievements">
+          <h2>Achievements (Detailed)</h2>
+          <table>
+            <thead>
+              <tr><th>Sport</th><th>Prize</th><th>Year / Notes</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Kabaddi</td><td>1st</td><td>School level</td></tr>
+              <tr><td>Handball</td><td>2nd</td><td>Inter-school</td></tr>
+              <tr><td>Cricket</td><td>1st</td><td>Captain of class team</td></tr>
+              <tr><td>Kho-Kho</td><td>1st</td><td>Excellent teamwork</td></tr>
+              <tr><td>Volleyball (Running)</td><td>2nd</td><td>Speed event</td></tr>
+              <tr><td>Football</td><td>2nd</td><td>Penalty shootout</td></tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section class="card" id="gallery">
+          <h2>Gallery</h2>
+          <div class="gallery">
+            <img src="gallery1.jpg" alt="playing kabaddi">
+            <img src="gallery2.jpg" alt="team photo">
+            <img src="gallery3.jpg" alt="trophy">
+          </div>
+        </section>
+
+      </main>
+
+      <aside>
+        <div class="card">
+          <h3>Quick facts</h3>
+          <div class="stats">
+            <div class="stat"><strong>6</strong><div class="muted">Class</div></div>
+            <div class="stat"><strong>6+</strong><div class="muted">Sports played</div></div>
+            <div class="stat"><strong>4</strong><div class="muted">1st prizes</div></div>
+          </div>
+
+          <h3 style="margin-top:14px">Skills</h3>
+          <div class="skills" style="margin-top:8px">
+            <div class="skill">Team player</div>
+            <div class="skill">Fast runner</div>
+            <div class="skill">Captain</div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:14px">
+          <h3>Contact</h3>
+          <p style="margin:8px 0">Want to invite me to a tournament or collaborate? Ask my parent or teacher to email: <br><strong>parent@example.com</strong></p>
+          <a class="btn" href="mailto:parent@example.com">Email</a>
+        </div>
+      </aside>
+    </div>
+
+    <footer>
+      Made with ❤️ — Updated for Varshith
+    </footer>
+  </div>
+
+  <script>
+    // Theme toggle
+    const page = document.getElementById('page');
+    const themeToggle = document.getElementById('themeToggle');
+    themeToggle.addEventListener('click', (e) => { e.preventDefault(); document.body.classList.toggle('dark'); });
+
+    // Simple avatar fallback
+    const avatar = document.getElementById('avatar');
+    avatar.onerror = function(){ avatar.src = 'https://via.placeholder.com/128x128?text=Varshith'; };
+
+    // Small accessibility: focus visible links
+    document.querySelectorAll('a').forEach(a => a.addEventListener('keydown', (e) => {
+      if(e.key === 'Enter') a.click();
+    }));
+  </script>
+</body>
+</html>
